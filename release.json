@@ -1,58 +1,58 @@
 {
-  "started_at": "2026-11-05T19:19:33.891331+00:00",
-  "finished_at": "2026-11-05T19:23:01.045969+00:00",
+  "started_at": "2026-12-22T03:58:55.313493+00:00",
+  "finished_at": "2026-12-22T04:01:43.479125+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-11-05T19:19:33.924Z",
-    "live": 738,
-    "selected": 22,
-    "updated": "2026-11-05T18:51:16.879Z",
-    "events": 595,
-    "daily_editions": 10,
+    "at": "2026-12-22T03:58:55.317Z",
+    "live": 3194,
+    "selected": 118,
+    "updated": "2026-12-22T01:27:39.111Z",
+    "events": 2578,
+    "daily_editions": 55,
     "categories": [
       {
-        "count": 25,
+        "count": 78,
         "category": "ai_energy"
       },
       {
-        "count": 24,
+        "count": 85,
         "category": "coal"
       },
       {
-        "count": 15,
+        "count": 60,
         "category": "hydro"
       },
       {
-        "count": 43,
+        "count": 302,
         "category": "hydrogen"
       },
       {
-        "count": 67,
+        "count": 359,
         "category": "industry"
       },
       {
-        "count": 60,
+        "count": 243,
         "category": "nuclear"
       },
       {
-        "count": 133,
+        "count": 565,
         "category": "oil_gas"
       },
       {
-        "count": 88,
+        "count": 333,
         "category": "power_grid"
       },
       {
-        "count": 72,
+        "count": 424,
         "category": "storage"
       },
       {
-        "count": 207,
+        "count": 719,
         "category": "wind_solar"
       },
       {
-        "count": 4,
+        "count": 26,
         "category": null
       }
     ],
@@ -106,26 +106,251 @@
         "key": "2026-11-05",
         "revision": 1,
         "generatedAt": "2026-11-05T00:00:52.187067+00:00"
+      },
+      {
+        "key": "2026-11-06",
+        "revision": 1,
+        "generatedAt": "2026-11-06T00:00:44.688588+00:00"
+      },
+      {
+        "key": "2026-11-07",
+        "revision": 1,
+        "generatedAt": "2026-11-07T00:00:07.545207+00:00"
+      },
+      {
+        "key": "2026-11-08",
+        "revision": 1,
+        "generatedAt": "2026-11-08T00:00:56.721376+00:00"
+      },
+      {
+        "key": "2026-11-09",
+        "revision": 1,
+        "generatedAt": "2026-11-09T00:00:27.389544+00:00"
+      },
+      {
+        "key": "2026-11-11",
+        "revision": 1,
+        "generatedAt": "2026-11-11T15:01:45.090442+00:00"
+      },
+      {
+        "key": "2026-11-12",
+        "revision": 1,
+        "generatedAt": "2026-11-12T00:00:44.787868+00:00"
+      },
+      {
+        "key": "2026-11-13",
+        "revision": 1,
+        "generatedAt": "2026-11-13T00:00:06.454655+00:00"
+      },
+      {
+        "key": "2026-11-14",
+        "revision": 1,
+        "generatedAt": "2026-11-14T00:00:16.752734+00:00"
+      },
+      {
+        "key": "2026-11-15",
+        "revision": 1,
+        "generatedAt": "2026-11-15T00:00:09.164974+00:00"
+      },
+      {
+        "key": "2026-11-16",
+        "revision": 1,
+        "generatedAt": "2026-11-16T00:00:51.214483+00:00"
+      },
+      {
+        "key": "2026-11-17",
+        "revision": 1,
+        "generatedAt": "2026-11-17T00:00:54.353205+00:00"
+      },
+      {
+        "key": "2026-11-18",
+        "revision": 1,
+        "generatedAt": "2026-11-18T00:00:54.314679+00:00"
+      },
+      {
+        "key": "2026-11-19",
+        "revision": 1,
+        "generatedAt": "2026-11-19T00:00:33.52362+00:00"
+      },
+      {
+        "key": "2026-11-20",
+        "revision": 1,
+        "generatedAt": "2026-11-20T00:00:43.893064+00:00"
+      },
+      {
+        "key": "2026-11-21",
+        "revision": 1,
+        "generatedAt": "2026-11-21T00:00:23.210686+00:00"
+      },
+      {
+        "key": "2026-11-22",
+        "revision": 1,
+        "generatedAt": "2026-11-22T00:00:36.258045+00:00"
+      },
+      {
+        "key": "2026-11-23",
+        "revision": 1,
+        "generatedAt": "2026-11-23T00:00:58.868073+00:00"
+      },
+      {
+        "key": "2026-11-24",
+        "revision": 1,
+        "generatedAt": "2026-11-24T00:00:40.122342+00:00"
+      },
+      {
+        "key": "2026-11-25",
+        "revision": 1,
+        "generatedAt": "2026-11-25T00:00:41.031533+00:00"
+      },
+      {
+        "key": "2026-11-26",
+        "revision": 1,
+        "generatedAt": "2026-11-26T00:00:45.425914+00:00"
+      },
+      {
+        "key": "2026-11-27",
+        "revision": 1,
+        "generatedAt": "2026-11-27T00:00:56.850081+00:00"
+      },
+      {
+        "key": "2026-11-28",
+        "revision": 1,
+        "generatedAt": "2026-11-28T00:00:47.687288+00:00"
+      },
+      {
+        "key": "2026-11-29",
+        "revision": 1,
+        "generatedAt": "2026-11-29T00:00:44.600588+00:00"
+      },
+      {
+        "key": "2026-11-30",
+        "revision": 1,
+        "generatedAt": "2026-11-30T00:00:37.012992+00:00"
+      },
+      {
+        "key": "2026-12-01",
+        "revision": 1,
+        "generatedAt": "2026-12-01T00:00:15.846957+00:00"
+      },
+      {
+        "key": "2026-12-02",
+        "revision": 1,
+        "generatedAt": "2026-12-02T00:00:59.599973+00:00"
+      },
+      {
+        "key": "2026-12-03",
+        "revision": 1,
+        "generatedAt": "2026-12-03T00:01:03.469896+00:00"
+      },
+      {
+        "key": "2026-12-04",
+        "revision": 1,
+        "generatedAt": "2026-12-04T00:00:22.275948+00:00"
+      },
+      {
+        "key": "2026-12-05",
+        "revision": 1,
+        "generatedAt": "2026-12-05T00:00:21.038064+00:00"
+      },
+      {
+        "key": "2026-12-06",
+        "revision": 1,
+        "generatedAt": "2026-12-06T00:01:03.131796+00:00"
+      },
+      {
+        "key": "2026-12-07",
+        "revision": 1,
+        "generatedAt": "2026-12-07T00:00:14.110956+00:00"
+      },
+      {
+        "key": "2026-12-08",
+        "revision": 1,
+        "generatedAt": "2026-12-08T00:00:36.543887+00:00"
+      },
+      {
+        "key": "2026-12-09",
+        "revision": 1,
+        "generatedAt": "2026-12-09T00:00:45.644181+00:00"
+      },
+      {
+        "key": "2026-12-10",
+        "revision": 1,
+        "generatedAt": "2026-12-10T00:00:47.957654+00:00"
+      },
+      {
+        "key": "2026-12-11",
+        "revision": 1,
+        "generatedAt": "2026-12-11T00:00:09.592704+00:00"
+      },
+      {
+        "key": "2026-12-12",
+        "revision": 1,
+        "generatedAt": "2026-12-12T00:00:51.298906+00:00"
+      },
+      {
+        "key": "2026-12-13",
+        "revision": 1,
+        "generatedAt": "2026-12-13T00:00:41.604374+00:00"
+      },
+      {
+        "key": "2026-12-15",
+        "revision": 1,
+        "generatedAt": "2026-12-15T00:00:40.890716+00:00"
+      },
+      {
+        "key": "2026-12-16",
+        "revision": 1,
+        "generatedAt": "2026-12-16T06:56:20.305124+00:00"
+      },
+      {
+        "key": "2026-12-17",
+        "revision": 1,
+        "generatedAt": "2026-12-17T00:00:11.200851+00:00"
+      },
+      {
+        "key": "2026-12-18",
+        "revision": 1,
+        "generatedAt": "2026-12-18T00:01:00.605121+00:00"
+      },
+      {
+        "key": "2026-12-19",
+        "revision": 1,
+        "generatedAt": "2026-12-19T00:00:04.710034+00:00"
+      },
+      {
+        "key": "2026-12-20",
+        "revision": 1,
+        "generatedAt": "2026-12-20T00:00:13.094233+00:00"
+      },
+      {
+        "key": "2026-12-21",
+        "revision": 1,
+        "generatedAt": "2026-12-21T00:00:49.80103+00:00"
+      },
+      {
+        "key": "2026-12-22",
+        "revision": 1,
+        "generatedAt": "2026-12-22T00:01:08.648807+00:00"
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-11-05T19:18:51.133Z",
-    "archive": 405,
+    "hot_updated": "2026-12-22T03:58:42.021Z",
+    "archive": 400,
     "modelsCalled": 0
   },
-  "stories_exported": 738,
-  "pages_exported": 1428,
+  "stories_exported": 2000,
+  "pages_exported": 6010,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261105T191933-5f33ac3a",
-  "content_digest": "f9c0d4db451585a39d338566481f77a2e48ad1a0cf2181e5a3c99a957e47aa3b",
-  "exporter_sha256": "31e72f1000562dcb94c758f8dfd2203a76b6e2bfa0c22977c67b201eb99db738",
+  "release_id": "20261222T035855-7dc5893c",
+  "content_digest": "b004fd466d7f9660b8c7b8ee988ac7ce0c33fce8dda2751f2f90573573e933ce",
+  "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 53934,
+  "internal_links_checked": 218673,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
