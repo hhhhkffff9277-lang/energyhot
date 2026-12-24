@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-22T06:31:13.464334+00:00",
-  "finished_at": "2026-12-22T06:45:34.037897+00:00",
+  "started_at": "2026-12-24T10:04:47.264573+00:00",
+  "finished_at": "2026-12-24T10:18:57.630487+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-22T06:31:13.476Z",
-    "live": 3194,
+    "at": "2026-12-24T10:04:47.286Z",
+    "live": 3195,
     "selected": 118,
-    "updated": "2026-12-22T01:27:39.111Z",
+    "updated": "2026-12-22T06:48:07.281Z",
     "events": 2578,
-    "daily_editions": 55,
+    "daily_editions": 56,
     "categories": [
       {
-        "count": 78,
+        "count": 79,
         "category": "ai_energy"
       },
       {
@@ -331,10 +331,15 @@
         "key": "2026-12-22",
         "revision": 1,
         "generatedAt": "2026-12-22T00:01:08.648807+00:00"
+      },
+      {
+        "key": "2026-12-23",
+        "revision": 1,
+        "generatedAt": "2026-12-23T00:00:11.698184+00:00"
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-22T06:30:30.379Z",
+    "hot_updated": "2026-12-24T10:03:50.184Z",
     "archive": 400,
     "modelsCalled": 0
   },
@@ -343,14 +348,14 @@
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261222T063113-92e3b402",
-  "content_digest": "d952fc80ef2d084bc115b9f977ae4bec5b37ca92c9deb61464b094836fb5d203",
+  "release_id": "20261224T100447-c7e7bcd7",
+  "content_digest": "b0c2b40d8724275b8361e3d4da4f2c7c4d88d6934102087a79882316698693f0",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 218673,
+  "internal_links_checked": 218647,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
