@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T07:49:36.700882+00:00",
-  "finished_at": "2026-12-25T08:04:00.474195+00:00",
+  "started_at": "2026-12-25T08:17:03.006862+00:00",
+  "finished_at": "2026-12-25T08:32:09.734935+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T07:49:36.709Z",
-    "live": 3216,
+    "at": "2026-12-25T08:17:03.018Z",
+    "live": 3217,
     "selected": 120,
-    "updated": "2026-12-25T07:38:52.351Z",
-    "events": 2594,
+    "updated": "2026-12-25T08:03:14.039Z",
+    "events": 2595,
     "daily_editions": 56,
     "categories": [
       {
@@ -36,7 +36,7 @@
         "category": "nuclear"
       },
       {
-        "count": 570,
+        "count": 571,
         "category": "oil_gas"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T07:49:11.186Z",
+    "hot_updated": "2026-12-25T08:16:15.383Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6048,
+  "pages_exported": 6050,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T074936-0297fbf0",
-  "content_digest": "370268a0dd9f60d96570a597bf41155c4648481d2073f09649d8c50728dc7ef9",
+  "release_id": "20261225T081703-e0b009c7",
+  "content_digest": "59c96084bb3f02e3fc02bbe6be05f3b7bdb17a3469fe79e864c0fb8fe2ca4cec",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 219942,
+  "internal_links_checked": 220008,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
