@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T10:36:13.096294+00:00",
-  "finished_at": "2026-12-25T10:51:34.290911+00:00",
+  "started_at": "2026-12-25T11:04:21.056795+00:00",
+  "finished_at": "2026-12-25T11:20:06.010603+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T10:36:13.117Z",
-    "live": 3222,
-    "selected": 120,
-    "updated": "2026-12-25T09:35:55.386Z",
-    "events": 2600,
+    "at": "2026-12-25T11:04:21.081Z",
+    "live": 3227,
+    "selected": 121,
+    "updated": "2026-12-25T11:02:03.929Z",
+    "events": 2605,
     "daily_editions": 56,
     "categories": [
       {
@@ -16,7 +16,7 @@
         "category": "ai_energy"
       },
       {
-        "count": 86,
+        "count": 87,
         "category": "coal"
       },
       {
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 364,
+        "count": 366,
         "category": "industry"
       },
       {
@@ -44,11 +44,11 @@
         "category": "power_grid"
       },
       {
-        "count": 426,
+        "count": 427,
         "category": "storage"
       },
       {
-        "count": 723,
+        "count": 724,
         "category": "wind_solar"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T10:35:54.750Z",
+    "hot_updated": "2026-12-25T11:04:10.676Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6061,
+  "pages_exported": 6071,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T103613-652e6338",
-  "content_digest": "26dd2e5ca83a338c3b77d02604f0e8108cfa6ad3faf793119ccf7ce80768bb71",
+  "release_id": "20261225T110421-4a63ad2b",
+  "content_digest": "997a00e8f2594a2407b9d73c685b4a48fe570b7a3c87fb0fbfe355b27cadb062",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 220372,
+  "internal_links_checked": 220706,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
