@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T05:59:16.899614+00:00",
-  "finished_at": "2026-12-25T06:14:19.038350+00:00",
+  "started_at": "2026-12-25T06:27:37.798820+00:00",
+  "finished_at": "2026-12-25T06:41:26.633631+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T05:59:16.913Z",
-    "live": 3201,
+    "at": "2026-12-25T06:27:37.807Z",
+    "live": 3203,
     "selected": 118,
-    "updated": "2026-12-25T04:46:17.994Z",
-    "events": 2582,
+    "updated": "2026-12-25T06:24:00.580Z",
+    "events": 2584,
     "daily_editions": 56,
     "categories": [
       {
@@ -20,7 +20,7 @@
         "category": "coal"
       },
       {
-        "count": 60,
+        "count": 61,
         "category": "hydro"
       },
       {
@@ -44,7 +44,7 @@
         "category": "power_grid"
       },
       {
-        "count": 424,
+        "count": 425,
         "category": "storage"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T05:58:07.518Z",
+    "hot_updated": "2026-12-25T06:27:31.281Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6019,
+  "pages_exported": 6023,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T055916-4a591fc0",
-  "content_digest": "f9b014bb29a20806e86fbcf5f0673dbb55a3b7387a1856311803c4fc0fb50754",
+  "release_id": "20261225T062737-b48b22a7",
+  "content_digest": "933cf89e13a26ccbc68782123b1d9cd9b7ccac9f65923a01439fa2ee01ad2ad3",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 218911,
+  "internal_links_checked": 219044,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
