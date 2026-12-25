@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T09:12:26.527300+00:00",
-  "finished_at": "2026-12-25T09:27:17.839038+00:00",
+  "started_at": "2026-12-25T09:40:11.980773+00:00",
+  "finished_at": "2026-12-25T09:55:03.023334+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T09:12:26.537Z",
-    "live": 3218,
+    "at": "2026-12-25T09:40:11.991Z",
+    "live": 3222,
     "selected": 120,
-    "updated": "2026-12-25T08:21:04.543Z",
-    "events": 2596,
+    "updated": "2026-12-25T09:35:55.386Z",
+    "events": 2600,
     "daily_editions": 56,
     "categories": [
       {
@@ -40,15 +40,15 @@
         "category": "oil_gas"
       },
       {
-        "count": 335,
+        "count": 336,
         "category": "power_grid"
       },
       {
-        "count": 425,
+        "count": 426,
         "category": "storage"
       },
       {
-        "count": 721,
+        "count": 723,
         "category": "wind_solar"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T09:11:52.260Z",
+    "hot_updated": "2026-12-25T09:39:54.567Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6052,
+  "pages_exported": 6060,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T091226-46f312d1",
-  "content_digest": "4208ad26cb227045de482188cb135a9b34777e310ac1c281feda4c9e03327b0a",
+  "release_id": "20261225T094011-860538b3",
+  "content_digest": "92e61b7a1a9c0233fa94b5284c5bc401eaa60b319694beecf8fa9d08ad255f84",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 220075,
+  "internal_links_checked": 220345,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
