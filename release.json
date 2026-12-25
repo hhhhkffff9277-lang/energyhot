@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T13:27:15.803113+00:00",
-  "finished_at": "2026-12-25T13:42:56.629933+00:00",
+  "started_at": "2026-12-25T13:55:55.062466+00:00",
+  "finished_at": "2026-12-25T14:11:23.688696+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T13:27:15.824Z",
-    "live": 3232,
+    "at": "2026-12-25T13:55:55.083Z",
+    "live": 3233,
     "selected": 124,
-    "updated": "2026-12-25T12:56:13.127Z",
-    "events": 2609,
+    "updated": "2026-12-25T13:45:15.222Z",
+    "events": 2610,
     "daily_editions": 56,
     "categories": [
       {
@@ -44,7 +44,7 @@
         "category": "power_grid"
       },
       {
-        "count": 429,
+        "count": 430,
         "category": "storage"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T13:26:10.142Z",
+    "hot_updated": "2026-12-25T13:55:11.893Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6080,
+  "pages_exported": 6082,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T132715-3d544e15",
-  "content_digest": "2e5763cbe78643b046bdf414e2aae88db26059e8857030c910c7f0aa69345423",
+  "release_id": "20261225T135555-efbcbda5",
+  "content_digest": "1d7e1c72c5b3f6fc17bde0b233b9b2d771d10edb36d1b1704c9dd43b0a563689",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 221028,
+  "internal_links_checked": 221097,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
