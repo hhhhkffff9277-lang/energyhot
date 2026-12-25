@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-25T12:29:54.704127+00:00",
-  "finished_at": "2026-12-25T12:45:13.465018+00:00",
+  "started_at": "2026-12-25T12:58:11.203365+00:00",
+  "finished_at": "2026-12-25T13:13:51.364691+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-25T12:29:54.727Z",
-    "live": 3227,
-    "selected": 121,
-    "updated": "2026-12-25T11:02:03.929Z",
-    "events": 2605,
+    "at": "2026-12-25T12:58:11.222Z",
+    "live": 3232,
+    "selected": 124,
+    "updated": "2026-12-25T12:56:13.127Z",
+    "events": 2609,
     "daily_editions": 56,
     "categories": [
       {
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 366,
+        "count": 368,
         "category": "industry"
       },
       {
@@ -44,11 +44,11 @@
         "category": "power_grid"
       },
       {
-        "count": 427,
+        "count": 429,
         "category": "storage"
       },
       {
-        "count": 724,
+        "count": 725,
         "category": "wind_solar"
       },
       {
@@ -339,23 +339,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-25T12:28:56.379Z",
+    "hot_updated": "2026-12-25T12:57:06.530Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6071,
+  "pages_exported": 6080,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261225T122954-0f6a624d",
-  "content_digest": "a6033c44b047b9b5c0cd14888fde956abeb5c3683ffa0e59ddfdbcd4c0591093",
+  "release_id": "20261225T125811-fc2863b7",
+  "content_digest": "d6575e71eae0da779961f97404114678b38a70ff97b7ecf32faf9bdfe42f1231",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 220706,
+  "internal_links_checked": 221028,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
