@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-12-26T23:36:43.993380+00:00",
-  "finished_at": "2026-12-26T23:52:23.083501+00:00",
+  "started_at": "2026-12-27T00:05:10.574627+00:00",
+  "finished_at": "2026-12-27T00:20:42.271142+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-26T23:36:44.016Z",
+    "at": "2026-12-27T00:05:10.595Z",
     "live": 3239,
     "selected": 124,
     "updated": "2026-12-26T16:08:37.481Z",
     "events": 2614,
-    "daily_editions": 57,
+    "daily_editions": 58,
     "categories": [
       {
         "count": 80,
@@ -341,26 +341,31 @@
         "key": "2026-12-26",
         "revision": 1,
         "generatedAt": "2026-12-26T00:00:30.271932+00:00"
+      },
+      {
+        "key": "2026-12-27",
+        "revision": 1,
+        "generatedAt": "2026-12-27T00:00:12.008164+00:00"
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-26T23:35:40.985Z",
+    "hot_updated": "2026-12-27T00:04:35.487Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6093,
+  "pages_exported": 6094,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261226T233643-3f9fca0c",
-  "content_digest": "588d59030e0fa82f7608eb5b0e0e6f19a134bce2f111f1eaaea6a1dd9be1d6d5",
+  "release_id": "20261227T000510-f30b29d0",
+  "content_digest": "c96a0f4325ef9b4bf3fe190dad38698623949d07cb06fe71c7c44595135084d8",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 221517,
+  "internal_links_checked": 221596,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
