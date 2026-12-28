@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-28T20:43:58.104637+00:00",
-  "finished_at": "2026-12-28T20:58:04.426589+00:00",
+  "started_at": "2026-12-28T21:10:59.851470+00:00",
+  "finished_at": "2026-12-28T21:23:47.915210+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-28T20:43:58.113Z",
+    "at": "2026-12-28T21:10:59.862Z",
     "live": 3273,
     "selected": 127,
     "updated": "2026-12-28T19:14:13.709Z",
@@ -354,7 +354,7 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-28T20:42:52.265Z",
+    "hot_updated": "2026-12-28T21:10:07.729Z",
     "archive": 400,
     "modelsCalled": 0
   },
@@ -363,8 +363,8 @@
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261228T204358-924e1803",
-  "content_digest": "5df2665cf4493244c64cc707d1b8a6a34ca03ca099f5deb14f170c757db02ab8",
+  "release_id": "20261228T211059-21ea6ec5",
+  "content_digest": "9f14b8ba99da744c8f6dc377e420e0e2613dfde16a07880ff729e61d9a8b65ad",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
