@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-29T12:39:31.198306+00:00",
-  "finished_at": "2026-12-29T12:52:09.668067+00:00",
+  "started_at": "2026-12-29T13:05:15.658969+00:00",
+  "finished_at": "2026-12-29T13:18:01.838910+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-29T12:39:31.206Z",
-    "live": 3292,
+    "at": "2026-12-29T13:05:15.667Z",
+    "live": 3293,
     "selected": 129,
-    "updated": "2026-12-29T11:20:40.710Z",
-    "events": 2658,
+    "updated": "2026-12-29T12:46:21.981Z",
+    "events": 2659,
     "daily_editions": 60,
     "categories": [
       {
@@ -16,7 +16,7 @@
         "category": "ai_energy"
       },
       {
-        "count": 95,
+        "count": 96,
         "category": "coal"
       },
       {
@@ -359,23 +359,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-29T12:39:02.046Z",
+    "hot_updated": "2026-12-29T13:05:12.996Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6192,
+  "pages_exported": 6194,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261229T123931-476483d1",
-  "content_digest": "d41630bb7e986214c9af42c13a6a78850b470f1afdd5c53e61a1582e77bc6f95",
+  "release_id": "20261229T130515-9e7894a8",
+  "content_digest": "0879dc79ef262d81b6b64a78dd1c8976b80bca31d7d0bf727d3b5e2dc2545b09",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 225027,
+  "internal_links_checked": 225094,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
