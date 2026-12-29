@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-29T21:14:24.688668+00:00",
-  "finished_at": "2026-12-29T21:27:12.668160+00:00",
+  "started_at": "2026-12-29T21:40:14.741526+00:00",
+  "finished_at": "2026-12-29T21:53:15.094920+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-29T21:14:24.696Z",
-    "live": 3305,
+    "at": "2026-12-29T21:40:14.749Z",
+    "live": 3307,
     "selected": 129,
-    "updated": "2026-12-29T19:30:38.169Z",
-    "events": 2671,
+    "updated": "2026-12-29T21:36:32.162Z",
+    "events": 2673,
     "daily_editions": 60,
     "categories": [
       {
@@ -28,11 +28,11 @@
         "category": "hydrogen"
       },
       {
-        "count": 381,
+        "count": 382,
         "category": "industry"
       },
       {
-        "count": 245,
+        "count": 246,
         "category": "nuclear"
       },
       {
@@ -359,23 +359,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-29T21:13:45.730Z",
+    "hot_updated": "2026-12-29T21:39:52.602Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6217,
+  "pages_exported": 6221,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261229T211424-b0da12c5",
-  "content_digest": "1f1853061de48728cc8b8a4e22caa45fad29dfbdc63bad891b057debd26fef85",
+  "release_id": "20261229T214014-7d473391",
+  "content_digest": "8c8972772d7641c39e1ae5fbf82a1dab569485a69420f2fa2c6f4922efcb89b6",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 225848,
+  "internal_links_checked": 225976,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
