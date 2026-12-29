@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-29T10:31:23.086814+00:00",
-  "finished_at": "2026-12-29T10:44:11.501306+00:00",
+  "started_at": "2026-12-29T10:56:58.233856+00:00",
+  "finished_at": "2026-12-29T11:09:37.591567+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-29T10:31:23.098Z",
-    "live": 3286,
+    "at": "2026-12-29T10:56:58.243Z",
+    "live": 3289,
     "selected": 129,
-    "updated": "2026-12-29T10:16:25.633Z",
-    "events": 2653,
+    "updated": "2026-12-29T10:47:25.430Z",
+    "events": 2656,
     "daily_editions": 60,
     "categories": [
       {
@@ -16,7 +16,7 @@
         "category": "ai_energy"
       },
       {
-        "count": 93,
+        "count": 94,
         "category": "coal"
       },
       {
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 375,
+        "count": 377,
         "category": "industry"
       },
       {
@@ -359,23 +359,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-29T10:30:23.957Z",
+    "hot_updated": "2026-12-29T10:56:46.053Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6183,
+  "pages_exported": 6189,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261229T103123-e5bf9827",
-  "content_digest": "bc35d9fb3383134b9ff29d068c4a1be9e48750f955776a53acb441021a44def6",
+  "release_id": "20261229T105658-b0980dc2",
+  "content_digest": "d6dd8d42fc31d647306d7bd9f6783eecf4dea88a1cfa11914f61a7430b58647d",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 224724,
+  "internal_links_checked": 224924,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
