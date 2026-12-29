@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-29T04:18:48.340694+00:00",
-  "finished_at": "2026-12-29T04:31:18.627185+00:00",
+  "started_at": "2026-12-29T04:44:09.950138+00:00",
+  "finished_at": "2026-12-29T04:57:03.143206+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-29T04:18:48.348Z",
-    "live": 3281,
+    "at": "2026-12-29T04:44:09.956Z",
+    "live": 3283,
     "selected": 129,
-    "updated": "2026-12-29T03:02:06.221Z",
-    "events": 2648,
+    "updated": "2026-12-29T04:44:08.405Z",
+    "events": 2649,
     "daily_editions": 60,
     "categories": [
       {
@@ -16,7 +16,7 @@
         "category": "ai_energy"
       },
       {
-        "count": 90,
+        "count": 91,
         "category": "coal"
       },
       {
@@ -40,7 +40,7 @@
         "category": "oil_gas"
       },
       {
-        "count": 343,
+        "count": 344,
         "category": "power_grid"
       },
       {
@@ -359,23 +359,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-29T04:17:57.267Z",
+    "hot_updated": "2026-12-29T04:44:05.401Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6173,
+  "pages_exported": 6176,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261229T041848-fcace30e",
-  "content_digest": "b4565997fa6f2732b5cfbb864c6611b91ed8bd0f0cc4aab4100b96b8aa9ae661",
+  "release_id": "20261229T044409-70eea168",
+  "content_digest": "01ce077f8819b35ce375e27eedd3710074c4e347614087ca96b36758d5dadbaa",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 224399,
+  "internal_links_checked": 224497,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
