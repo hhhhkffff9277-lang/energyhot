@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-29T19:05:36.324497+00:00",
-  "finished_at": "2026-12-29T19:18:25.575888+00:00",
+  "started_at": "2026-12-29T19:31:34.140970+00:00",
+  "finished_at": "2026-12-29T19:44:19.172863+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-29T19:05:36.333Z",
-    "live": 3303,
+    "at": "2026-12-29T19:31:34.151Z",
+    "live": 3305,
     "selected": 129,
-    "updated": "2026-12-29T18:26:40.128Z",
-    "events": 2669,
+    "updated": "2026-12-29T19:30:38.169Z",
+    "events": 2671,
     "daily_editions": 60,
     "categories": [
       {
@@ -48,7 +48,7 @@
         "category": "storage"
       },
       {
-        "count": 741,
+        "count": 743,
         "category": "wind_solar"
       },
       {
@@ -359,23 +359,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-29T19:05:25.678Z",
+    "hot_updated": "2026-12-29T19:30:34.459Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6213,
+  "pages_exported": 6217,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261229T190536-20c793a1",
-  "content_digest": "a7c0ec314af8b9d4ebabdf3b58c40ebfeb9c7775c7b8d4ba3f4db9c541f6af58",
+  "release_id": "20261229T193134-c6222387",
+  "content_digest": "d35ac4cfc756c32e56e95c5f67317c9a72b91c7a3963dca59003720c2d8b6552",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 225721,
+  "internal_links_checked": 225848,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
