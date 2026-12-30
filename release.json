@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-30T20:48:04.402104+00:00",
-  "finished_at": "2026-12-30T21:05:03.838280+00:00",
+  "started_at": "2026-12-30T21:18:20.333034+00:00",
+  "finished_at": "2026-12-30T21:35:16.320356+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-30T20:48:04.412Z",
-    "live": 3346,
+    "at": "2026-12-30T21:18:20.343Z",
+    "live": 3348,
     "selected": 133,
-    "updated": "2026-12-30T20:28:19.115Z",
-    "events": 2706,
+    "updated": "2026-12-30T21:16:15.602Z",
+    "events": 2708,
     "daily_editions": 61,
     "categories": [
       {
@@ -24,7 +24,7 @@
         "category": "hydro"
       },
       {
-        "count": 310,
+        "count": 311,
         "category": "hydrogen"
       },
       {
@@ -40,7 +40,7 @@
         "category": "oil_gas"
       },
       {
-        "count": 346,
+        "count": 347,
         "category": "power_grid"
       },
       {
@@ -364,23 +364,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-30T20:47:24.654Z",
+    "hot_updated": "2026-12-30T21:17:23.464Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6296,
+  "pages_exported": 6300,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261230T204804-6c01b0c5",
-  "content_digest": "e1cf0bd5cc3d482ce8ab421cded5f2a0abe2161d7c923e7b614eb69562ceb29c",
+  "release_id": "20261230T211820-aff7addb",
+  "content_digest": "6e121b2d8f52f2050ff5435b81a5b8b62f1cae6e8330c11a653fd143fe50d717",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 228581,
+  "internal_links_checked": 228715,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
