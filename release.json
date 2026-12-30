@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-30T14:15:11.109816+00:00",
-  "finished_at": "2026-12-30T14:31:42.469895+00:00",
+  "started_at": "2026-12-30T14:45:11.688900+00:00",
+  "finished_at": "2026-12-30T15:02:05.840324+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-30T14:15:11.120Z",
-    "live": 3335,
+    "at": "2026-12-30T14:45:11.699Z",
+    "live": 3338,
     "selected": 132,
-    "updated": "2026-12-30T13:52:35.216Z",
-    "events": 2697,
+    "updated": "2026-12-30T14:22:46.942Z",
+    "events": 2700,
     "daily_editions": 61,
     "categories": [
       {
@@ -32,7 +32,7 @@
         "category": "industry"
       },
       {
-        "count": 248,
+        "count": 249,
         "category": "nuclear"
       },
       {
@@ -48,7 +48,7 @@
         "category": "storage"
       },
       {
-        "count": 750,
+        "count": 752,
         "category": "wind_solar"
       },
       {
@@ -364,23 +364,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-30T14:14:08.237Z",
+    "hot_updated": "2026-12-30T14:44:10.141Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6278,
+  "pages_exported": 6282,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261230T141511-2de614fd",
-  "content_digest": "32bb5911557af440455560f09c782dc8085e75497c270baec056e8199e6bf769",
+  "release_id": "20261230T144511-840852c6",
+  "content_digest": "886fb7e5b75d84fee4797cdc3704ee73d74b4955c9e0e172a22af09c04f306f3",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 227991,
+  "internal_links_checked": 228120,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
