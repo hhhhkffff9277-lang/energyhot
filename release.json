@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-30T05:13:59.594910+00:00",
-  "finished_at": "2026-12-30T05:29:07.819811+00:00",
+  "started_at": "2026-12-30T05:42:04.242426+00:00",
+  "finished_at": "2026-12-30T05:57:22.587842+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-30T05:13:59.604Z",
-    "live": 3316,
-    "selected": 129,
-    "updated": "2026-12-30T05:12:36.446Z",
-    "events": 2681,
+    "at": "2026-12-30T05:42:04.252Z",
+    "live": 3318,
+    "selected": 130,
+    "updated": "2026-12-30T05:17:51.450Z",
+    "events": 2682,
     "daily_editions": 61,
     "categories": [
       {
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 384,
+        "count": 385,
         "category": "industry"
       },
       {
@@ -36,7 +36,7 @@
         "category": "nuclear"
       },
       {
-        "count": 582,
+        "count": 583,
         "category": "oil_gas"
       },
       {
@@ -364,23 +364,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-30T05:13:08.350Z",
+    "hot_updated": "2026-12-30T05:41:14.127Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6240,
+  "pages_exported": 6243,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261230T051359-de26e151",
-  "content_digest": "c4e2c8b85fb2a99917b6979f29b01c784f4dabaa20a0ddb84b4d0cb0a1e4dadd",
+  "release_id": "20261230T054204-8f028395",
+  "content_digest": "a4c9edbceee694550c6cc45d480d8bef58ab7b4fd1aa90371790c2e409ec3c29",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 226665,
+  "internal_links_checked": 226776,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
