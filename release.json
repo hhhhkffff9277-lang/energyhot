@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-30T12:23:31.225994+00:00",
-  "finished_at": "2026-12-30T12:36:41.583290+00:00",
+  "started_at": "2026-12-30T12:51:02.762942+00:00",
+  "finished_at": "2026-12-30T13:03:31.611818+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-30T12:23:31.237Z",
-    "live": 3333,
+    "at": "2026-12-30T12:51:02.773Z",
+    "live": 3334,
     "selected": 132,
-    "updated": "2026-12-30T12:22:43.536Z",
-    "events": 2695,
+    "updated": "2026-12-30T12:45:16.589Z",
+    "events": 2696,
     "daily_editions": 61,
     "categories": [
       {
@@ -40,7 +40,7 @@
         "category": "oil_gas"
       },
       {
-        "count": 345,
+        "count": 346,
         "category": "power_grid"
       },
       {
@@ -364,23 +364,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-30T12:22:35.173Z",
+    "hot_updated": "2026-12-30T12:50:56.289Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6272,
+  "pages_exported": 6274,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261230T122331-80595655",
-  "content_digest": "48577e810f0ff0cfe482c7c9aa1c54e50e42acf99a10b3c7151761c83f6425c1",
+  "release_id": "20261230T125102-117b9e49",
+  "content_digest": "95ce603be59d1fee4f55b7e6b4c704ff82b65bc2ebc41056c1438f8f34b8b350",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 227787,
+  "internal_links_checked": 227854,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
