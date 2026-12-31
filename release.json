@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-31T05:38:54.285304+00:00",
-  "finished_at": "2026-12-31T05:51:35.572295+00:00",
+  "started_at": "2026-12-31T06:04:22.097458+00:00",
+  "finished_at": "2026-12-31T06:16:55.505811+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-31T05:38:54.294Z",
-    "live": 3358,
-    "selected": 135,
-    "updated": "2026-12-31T05:28:22.058Z",
+    "at": "2026-12-31T06:04:22.106Z",
+    "live": 3360,
+    "selected": 136,
+    "updated": "2026-12-31T05:55:14.672Z",
     "events": 2713,
     "daily_editions": 62,
     "categories": [
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 389,
+        "count": 390,
         "category": "industry"
       },
       {
@@ -40,7 +40,7 @@
         "category": "oil_gas"
       },
       {
-        "count": 348,
+        "count": 349,
         "category": "power_grid"
       },
       {
@@ -369,23 +369,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-31T05:38:41.320Z",
+    "hot_updated": "2026-12-31T06:03:18.663Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6316,
+  "pages_exported": 6318,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261231T053854-49b81e33",
-  "content_digest": "98ef06e9c6ffc3dfebfa45b00cc31266b1e7dab3a8009f3ee7162e216558cf6b",
+  "release_id": "20261231T060422-c8b63cba",
+  "content_digest": "40b56e5f4577088052a4accdde30ce7dbc171388a3f517a754a42a063d761aab",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 229355,
+  "internal_links_checked": 229446,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
