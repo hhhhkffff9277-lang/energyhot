@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-31T16:39:08.451673+00:00",
-  "finished_at": "2026-12-31T16:54:02.044129+00:00",
+  "started_at": "2026-12-31T17:07:17.758388+00:00",
+  "finished_at": "2026-12-31T17:22:12.189078+00:00",
   "public_url": "https://hhhhkffff9277-lang.github.io/energyhot/",
   "native_status": {
     "contract": "energyhot-reader-v1",
-    "at": "2026-12-31T16:39:08.461Z",
-    "live": 3378,
+    "at": "2026-12-31T17:07:17.769Z",
+    "live": 3381,
     "selected": 140,
-    "updated": "2026-12-31T16:34:58.085Z",
-    "events": 2726,
+    "updated": "2026-12-31T17:04:52.047Z",
+    "events": 2728,
     "daily_editions": 62,
     "categories": [
       {
@@ -28,7 +28,7 @@
         "category": "hydrogen"
       },
       {
-        "count": 393,
+        "count": 394,
         "category": "industry"
       },
       {
@@ -48,7 +48,7 @@
         "category": "storage"
       },
       {
-        "count": 763,
+        "count": 765,
         "category": "wind_solar"
       },
       {
@@ -369,23 +369,23 @@
       }
     ],
     "hot": 0,
-    "hot_updated": "2026-12-31T16:38:25.788Z",
+    "hot_updated": "2026-12-31T17:07:10.847Z",
     "archive": 400,
     "modelsCalled": 0
   },
   "stories_exported": 2000,
-  "pages_exported": 6350,
+  "pages_exported": 6355,
   "unavailable_routes": {},
   "models_called": 0,
   "collector_calls": 0,
-  "release_id": "20261231T163908-b84c61b2",
-  "content_digest": "d26d58f60aebb012225caf5341ae95d00f8aa4061f28fe6eeb7ee293273a096f",
+  "release_id": "20261231T170717-ebbdb6ff",
+  "content_digest": "f5d922f8dc285efd247f818d299d093734affd87e85156cc76c84b125be6c70a",
   "exporter_sha256": "45d0b48bd28fbb8eb8f262d31dbcd5f80e96767b5cece01d788392bb188bb46c",
   "automatic_sync_installed": true,
   "sync_interval_seconds": 600,
   "private_archive_exported": false,
   "workbench_exported": false,
-  "internal_links_checked": 230559,
+  "internal_links_checked": 230723,
   "internal_broken_links": 0,
   "upstream_brand_assets_exported": false,
   "unconfirmed_terms_exported": false,
